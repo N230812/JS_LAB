@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Canteen | Fresh & Delicious</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">🍴 Campus<span>Canteen</span></h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#cart">My Cart</a></li>
+            </ul>
+
+            <a href="#menu" class="nav-button">Order Now</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">FRESH FOOD • HAPPY MOMENTS</p>
+
+            <h1>Good Food,<br>Great Memories!</h1>
+
+            <p>
+                Enjoy delicious meals made fresh every day.
+                Your favourite campus food is just a click away.
+            </p>
+
+            <a href="#menu" class="main-button">Explore Menu →</a>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div>
+            <span>🥗</span>
+            <h3>Fresh Ingredients</h3>
+            <p>Freshly prepared meals</p>
+        </div>
+
+        <div>
+            <span>⚡</span>
+            <h3>Quick Service</h3>
+            <p>Fast and easy ordering</p>
+        </div>
+
+        <div>
+            <span>💰</span>
+            <h3>Affordable Prices</h3>
+            <p>Food within your budget</p>
+        </div>
+    </section>
+
+    <!-- Food Menu -->
+    <section class="menu-section" id="menu">
+
+        <div class="section-heading">
+            <p>WHAT WE SERVE</p>
+            <h2>Explore Our Menu</h2>
+            <span>Delicious food prepared with love.</span>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                placeholder="Search your favourite food...">
+        </div>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600" alt="Veg Fried Rice">
+                <div class="food-info">
+                    <span class="food-category">POPULAR</span>
+                    <h3>Veg Fried Rice</h3>
+                    <p>Delicious rice with fresh vegetables.</p>
+                    <div class="food-bottom">
+                        <h3>₹80</h3>
+                        <button class="add-button" data-name="Veg Fried Rice" data-price="80">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://media.istockphoto.com/id/1345624336/photo/chicken-biriyani.webp?a=1&b=1&s=612x612&w=0&k=20&c=a8j_p9BkWtsSX7WkcqeetigH8PYWXGayIGto9GiehNY=" alt="Chicken Biryani">
+                <div class="food-info">
+                    <span class="food-category">BEST SELLER</span>
+                    <h3>Chicken Biryani</h3>
+                    <p>Rich flavour with aromatic spices.</p>
+                    <div class="food-bottom">
+                        <h3>₹150</h3>
+                        <button class="add-button" data-name="Chicken Biryani" data-price="150">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=600" alt="Masala Dosa">
+                <div class="food-info">
+                    <span class="food-category">SOUTH INDIAN</span>
+                    <h3>Masala Dosa</h3>
+                    <p>Crispy dosa served with chutney.</p>
+                    <div class="food-bottom">
+                        <h3>₹60</h3>
+                        <button class="add-button" data-name="Masala Dosa" data-price="60">Add +</button>
+                    </div>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://media.istockphoto.com/id/1205482203/photo/kerala-parotta-popularly-known-as-paratha-or-porotta-is-a-delicacy-from-the-state-of-kerala.webp?a=1&b=1&s=612x612&w=0&k=20&c=lcuL5kdsrCcG2amsHNfRTEHSqfkoV5MlQvgt5szcsnA=" alt="parota">
+                <div class="food-info">
+                    <span class="food-category">ONE-BITE</span>
+                    <h3>Parota</h3>
+                    <p>Crispy Parota with Delicious Curry.</p>
+                    <div class="food-bottom">
+                        <h3>₹90</h3>
+                        <button class="add-button" data-name="Parota" data-price="90">Add +</button>
+                    </div>
+                </div>
+            </div>
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1648865647126-af7aecd43b0f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Bread">
+                <div class="food-info">
+                    <span class="food-category">QUICK BITE</span>
+                    <h3>Bread</h3>
+                    <p>Fresh and tasty Bread.</p>
+                    <div class="food-bottom">
+                        <h3>₹50</h3>
+                        <button class="add-button" data-name="Bread" data-price="50">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card">
+                <img src="https://media.istockphoto.com/id/2261889980/photo/two-iced-latte-macchiato-drinks-with-cinnamon-in-clear-glasses-on-marble-table.webp?a=1&b=1&s=612x612&w=0&k=20&c=2uFDgYGa8S1M2qN5N8GEEYRMkFf4BtFVOk1VRwUhxsk=" alt="MilkShake">
+                <div class="food-info">
+                    <span class="food-category">FRESH DRINK</span>
+                    <h3>MilkShake</h3>
+                    <p>Refreshing fruit juice for your day.</p>
+                    <div class="food-bottom">
+                        <h3>₹100</h3>
+                        <button class="add-button" data-name="MilkShake" data-price="100">Add +</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults" class="empty-message" hidden>
+            No food items found.
+        </p>
+    </section>
+
+    <!-- Shopping Cart -->
+    <section class="cart-section" id="cart">
+
+        <div class="section-heading">
+            <p>YOUR SELECTION</p>
+            <h2>Shopping Cart 🛒</h2>
+            <span>Review your order before checkout.</span>
+        </div>
+
+        <div class="cart-box">
+
+            <div id="cartItems">
+                <p class="empty-cart">Your cart is empty. Add some delicious food!</p>
+            </div>
+
+            <div class="bill-details">
+                <h3>Bill Summary</h3>
+
+                <div class="bill-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+
+                <div class="bill-row">
+                    <span>GST (5%)</span>
+                    <span id="gst">₹0</span>
+                </div>
+
+                <div class="bill-row">
+                    <span>Discount (10%)</span>
+                    <span id="discount">₹0</span>
+                </div>
+
+                <div class="bill-row final-total">
+                    <span>Total Amount</span>
+                    <span id="total">₹0</span>
+                </div>
+
+                <button id="checkoutBtn" class="checkout-button">
+                    Place Your Order →
+                </button>
+
+                <p class="cart-note">Thank you for choosing Campus Canteen!</p>
+            </div>
+
+        </div>
+    </section>
+    <!-- JavaScript Lab Section -->
+<section class="javascript-lab" id="javascript-lab">
+
+    <h2>JavaScript Lab</h2>
+    <p class="lab-description">
+        Explore JavaScript concepts through simple interactive examples.
+    </p>
+
+    <div class="lab-container">
+        <!-- Variables -->
+<div class="lab-card">
+    <h3>Variables and Data Types</h3>
+    <p>Learn how variables store different values.</p>
+    <button onclick="displayVariables()">View Variables</button>
+</div>
+
+<!-- Operators -->
+<div class="lab-card">
+    <h3>Operators</h3>
+    <p>Perform mathematical operations.</p>
+    <button onclick="calculateBill()">Calculate Bill</button>
+</div>
+
+<!-- Scope -->
+<div class="lab-card">
+    <h3>Variable Scope</h3>
+    <p>Understand global and local variables.</p>
+    <button onclick="displayScope()">View Scope</button>
+</div>
+
+<!-- Functions -->
+<div class="lab-card">
+    <h3>Simple Function</h3>
+    <p>Demonstrate a function without parameters.</p>
+    <button onclick="simpleFunction()">Run Function</button>
+</div>
+
+<div class="lab-card">
+    <h3>Parameterized Function</h3>
+    <p>Add two numbers using parameters.</p>
+    <button onclick="parameterFunction()">Add Numbers</button>
+</div>
+
+<div class="lab-card">
+    <h3>Anonymous Function</h3>
+    <p>Execute an anonymous function.</p>
+    <button onclick="greet()">Run Anonymous Function</button>
+</div>
+
+<div class="lab-card">
+    <h3>Arrow Function</h3>
+    <p>Multiply two numbers using an arrow function.</p>
+    <button onclick="arrowFunction()">Multiply Numbers</button>
+</div>
+
+<!-- Arrays and Objects -->
+<div class="lab-card">
+    <h3>Arrays</h3>
+    <p>Display a collection of food items.</p>
+    <button onclick="displayFoodItems()">View Array</button>
+</div>
+
+<div class="lab-card">
+    <h3>Objects</h3>
+    <p>Display food details using an object.</p>
+    <button onclick="displayFoodObject()">View Object</button>
+</div>
+
+        <div class="lab-card">
+            <h3>Alert Box</h3>
+            <p>Display a welcome message.</p>
+            <button onclick="showAlert()">Show Alert</button>
+        </div>
+
+        <div class="lab-card">
+            <h3> Confirm Box</h3>
+            <p>Confirm your order.</p>
+            <button onclick="confirmOrder()">Confirm Order</button>
+        </div>
+
+        <div class="lab-card">
+            <h3> Prompt Box</h3>
+            <p>Enter your name.</p>
+            <button onclick="getCustomerName()">Enter Name</button>
+        </div>
+
+        <div class="lab-card">
+            <h3>Mouse Event</h3>
+            <p>Click the button to trigger an event.</p>
+            <button onclick="triggerEvent()">Trigger Event</button>
+        </div>
+
+        <div class="lab-card">
+            <h3> Custom Event</h3>
+            <p>Create and trigger a custom event.</p>
+            <button onclick="generateCustomEvent()">Generate Event</button>
+        </div>
+
+        <div class="lab-card">
+            <h3> Add Event Listener</h3>
+            <p>Automatically add an item to the cart.</p>
+            <button id="autoAddButton">Auto Add to Cart</button>
+        </div>
+
+        <div class="lab-card">
+            <h3> Remove Event Listener</h3>
+            <p>Stop the button event.</p>
+            <button id="removeEventButton">Remove Event</button>
+        </div>
+
+    </div>
+
+    <p id="lab-output">Your results will appear here.</p>
+
+</section>
+
+    <!-- About -->
+    <section class="about-section" id="about">
+        <div>
+            <p class="tagline">ABOUT OUR CANTEEN</p>
+            <h2>Making Every Meal Special</h2>
+            <p>
+                Campus Canteen brings students their favourite
+                meals at affordable prices. We believe that
+                good food makes every campus moment better.
+            </p>
+            <a href="#menu" class="main-button">Order Your Favourite Food</a>
+        </div>
+
+        <div class="about-image">0
+            <img src="https://images.unsplash.com/photo-1727404679933-99daa2a7573a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="Delicious food">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>🍴 Campus Canteen</h2>
+        <p>Fresh Food. Happy Students. Every Day.</p>
+        <p class="copyright">© 2026 Campus Canteen. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
